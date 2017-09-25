@@ -11,7 +11,7 @@
 
 ## IndexedDB (over LocalStorage)
 * API 스펙 상의 한계로, 로컬 캐싱이 필요함.
-* localStorage는 공간의 제약이 심하며, 동기적이기 때문에 Render blocking이 발생함.
+* localStorage는 공간의 제약이 심하며, 동기적이기 때문에 render blocking이 발생함.
 * IndexedDB는 브라우저가 공간을 알아서 관리하며(Best effort 또는 Persistent 전략), 비동기적으로 동작함.
 * IndexedDB low-level API를 직접 사용하는 것은 불편하므로, 대신 매우 가벼운 [IDB-Keyval]를 사용함.
 
@@ -20,16 +20,19 @@
 ## Package Manager
 * yarn 대신 [npm5] 사용.
 
+## Bundler
+* webpack 사용.
+
+## Transpiler
+* Babel 사용.
+* 타겟은 Chrome 61임.
+
 ## Linters
 * eslint만 도입함.
 * htmlhint, stylelint는 제외.
 
-## Bundler
-* webpack 사용.
-
-## Transpile
-* Babel 사용.
-* 타겟은 Chrome 61임.
+## CI
+* Travis CI를 연동시킴.
 
 # 문서화
 
