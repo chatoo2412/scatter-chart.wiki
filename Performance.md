@@ -18,6 +18,8 @@
 
 ## OffscreenCanvas
 * 아직 Chrome이 제대로 지원하지 않음.
+* 현재는 점이 찍히는 부분(Plot area)만 전용 Canvas를 만들어 연산을 수행하고 있음.
+* Plot cnavas에 렌더링이 끝나면 원본 canvas에 삽입하며, 명시적인 layered DOM으로 구성하지는 않음.
 * 차후에 브라우저가 [OffscreenCanvas]를 제대로 지원할 때 Web Worker와 함께 적용하면 상당한 성능 개선이 있을 것으로 예상함.
 
 # HTTP
@@ -51,7 +53,7 @@
 ## 성능 테스트 결과
 [[Home#프로젝트 성능]]
 
-[Optimizing canvas]:https://developer.mozilla.org/ko/docs/Web/API/Canvas_API/Tutorial/Optimizing_canvas
+[Optimizing canvas]: https://developer.mozilla.org/ko/docs/Web/API/Canvas_API/Tutorial/Optimizing_canvas
 [Improving HTML5 Canvas Performance]: https://www.html5rocks.com/en/tutorials/canvas/performance/
 [Optimizing your JavaScript game for Firefox OS]: https://hacks.mozilla.org/2013/05/optimizing-your-javascript-game-for-firefox-os/
 [OffscreenCanvas]: https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas
