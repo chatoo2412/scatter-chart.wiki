@@ -8,7 +8,7 @@
 ## Pixel perfection
 * 모든 픽셀값은 반올림하여 Anti-aliasing 방지.
 * HiDPI 디스플레이를 고려함. (`devicePixelRatio`가 정수가 아닌 장치에는 확인이 필요함.)
-* `imageSmoothingEnabled`, `image-rendering` 적용.
+* [imageSmoothingEnabled], [image-rendering] 적용.
 * [canvas-rect-vs-circle]
 * [lineWidth problem]
 
@@ -64,3 +64,5 @@
 [number-vs-parseint-vs-plus]: https://jsperf.com/number-vs-parseint-vs-plus/24
 [lineWidth problem]: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Applying_styles_and_colors#A_lineWidth_example
 [Browserscope]: http://www.browserscope.org/?category=network
+[imageSmoothingEnabled]: https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/imageSmoothingEnabled
+[image-rendering]: https://developer.mozilla.org/en-US/docs/Web/CSS/image-rendering
