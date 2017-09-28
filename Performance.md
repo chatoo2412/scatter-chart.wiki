@@ -53,7 +53,7 @@
 ## 성능 테스트 결과
 [[Home#프로젝트 성능]]
 
-[Optimizing canvas]: https://developer.mozilla.org/ko/docs/Web/API/Canvas_API/Tutorial/Optimizing_canvas
+[Optimizing canvas]: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Optimizing_canvas
 [Improving HTML5 Canvas Performance]: https://www.html5rocks.com/en/tutorials/canvas/performance/
 [Optimizing your JavaScript game for Firefox OS]: https://hacks.mozilla.org/2013/05/optimizing-your-javascript-game-for-firefox-os/
 [OffscreenCanvas]: https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas
