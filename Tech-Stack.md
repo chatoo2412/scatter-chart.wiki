@@ -17,6 +17,9 @@
 
 # 개발도구
 
+## 프로세스 관리
+* GitHub의 [projects] 기능 이용.
+
 ## Package Manager
 * yarn 대신 [npm5] 사용.
 
@@ -45,3 +48,4 @@
 [npm5]: https://yarnpkg.com/blog/2017/05/31/determinism/
 [IDB-Keyval]: https://github.com/jakearchibald/idb-keyval
 [axios]: https://github.com/mzabriskie/axios
+[projects]: https://github.com/chatii2412/scatter-chart/projects
