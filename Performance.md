@@ -50,8 +50,14 @@
 * 따라서 Babel transpile은 Chrome 61까지만을 타겟으로 함.
 * [Six Speed]
 
-## 성능 테스트 결과
+# 성능 테스트 결과
 [[Home#프로젝트 성능]]
+
+# 성능 개선의 여지
+미미하지만 성능을 개선할 수 있는 몇몇 부분이 존재함.
+* Web Worker
+* Canvas state 변경을 최소화([save], [restore] 활용)
+* 레이블 등 갱신 범위 최소화
 
 [Optimizing canvas]: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Optimizing_canvas
 [Improving HTML5 Canvas Performance]: https://www.html5rocks.com/en/tutorials/canvas/performance/
@@ -66,3 +72,5 @@
 [Browserscope]: http://www.browserscope.org/?category=network
 [imageSmoothingEnabled]: https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/imageSmoothingEnabled
 [image-rendering]: https://developer.mozilla.org/en-US/docs/Web/CSS/image-rendering
+[save]: https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/save
+[restore]: https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/restore
