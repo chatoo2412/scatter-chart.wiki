@@ -57,7 +57,7 @@
 미미하지만 성능을 개선할 수 있는 몇몇 부분이 존재함.
 * Web Worker
 * Canvas state 변경을 최소화([save], [restore] 활용)
-* 레이블 등 갱신 범위 최소화
+* Canvas redraw 범위 최소화
 
 [Optimizing canvas]: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Optimizing_canvas
 [Improving HTML5 Canvas Performance]: https://www.html5rocks.com/en/tutorials/canvas/performance/
